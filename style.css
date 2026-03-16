@@ -1,0 +1,54 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial;
+    background: #111;
+  }
+  
+  
+  .parallax {
+    height: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  .city {
+    background-image: url("newyork.jpg");
+  }
+  
+  .spider {
+    background-image: url("spiderbite.jpeg");
+  }
+  
+  .spiderman {
+    background-image: url("spiderman.jpg");
+  }
+  
+  
+  .scroll{
+    text-align:center;
+    font-size:18px;
+    padding:15px;
+    background:#111;
+    color:white;
+    letter-spacing:2px;
+  }
+  
+  .text {
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 22px;
+    max-width: 700px;
+    margin: 80px auto;
+    border-radius: 8px;
+    line-height: 1.6;
+  }
+  
+  h2{
+    color:#e62429;
+    letter-spacing:2px;
+    margin-bottom:10px;
+  }
